@@ -1,15 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cute Kirjastokahvila</title>
+    <title>Cute Library Cafe Oy</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h1>Cute Kirjastokahvila</h1>
+    <nav>
+        <!-- Hidden checkbox — the toggle state is stored here -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle"> <!-- type= Defines what kind of input element it is; creates a checkbox, id= uniquely identifies the element, class= used for CSS styling and selection. We have created a checkbox that will store whether the navigation menu is open or closed. -->
+        <!-- Clicking this label checks/unchecks the checkbox above -->. 
+        <label for="nav-toggle" class="nav-toggle-label">Menu</label> <!-- The for="nav-toggle" connects the label to the checkbox because it matches the checkbox's id. -->
+        <!-- Nav links: hidden on mobile until hamburger is clicked -->
+        <div class="nav-links"> <!--grouping the content-->
+            <a href="index.html" class="active">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
 </header>
 <footer>
     <p>Get in touch if you need more information!</p>
