@@ -4,11 +4,251 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cafe library</title>
+    <link rel="icon" type="image/x-icon" href="./kuvat/logo.png"> <!--logo näkyvyy title-kohdassa verkkosivulla -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
      <link rel="stylesheet" href="style.css" />
      <!-- linkitetty css tiedosto -->
+      <style>
+        footer {
+          background-color: black;
+          padding: 60px 0;
+          text-align: center;
+        }
+      </style>
 </head>
   <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <!--logo keskelle-->
+        <a class="navbar-brand position-absolute start-50 translate-middle-x" href="#">
+          <img src="./kuvat/logo.png" alt="Logo">
+        </a>
 
+  <div class="container-fluid">
+    <a class="nav-link text-white" href="./index.html">Etusivu</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+    <li class="nav-item">
+        <a class="nav-link" href="./menu.html">Menu</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./tietoameistä.html">Tietoa meistä</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./Yhteydestiedot.html">Yhteystiedot</a>
+    </li>
+</ul>
+    </div>
+  </div>
+</nav>
+<h1 class="text-center my-5"> Menu </h1>
+<h2 class="text-center my-5"> Juomat </h2>
+
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/cafe latte 1.png" class="card-img-top" alt="Cafe latte">
+      <div class="card-body">
+        <h5 class="card-title">Cafe Latte</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/chai latte 2.png" class="card-img-top" alt="Chai latte">
+      <div class="card-body">
+        <h5 class="card-title">Chai Latte</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/kaakao 2.png" class="card-img-top" alt="Kaakao">
+      <div class="card-body">
+        <h5 class="card-title">Kaakao</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/kahvi 2.png" class="card-img-top" alt="Kahvi">
+      <div class="card-body">
+        <h5 class="card-title">Kahvi</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/tee 2.png" class="card-img-top" alt="Tee">
+      <div class="card-body">
+        <h5 class="card-title">Tee</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/frappe 1.png" class="card-img-top" alt="Frappe">
+      <div class="card-body">
+        <h5 class="card-title">Frappe</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/cappuccino 2.png" class="card-img-top" alt="Cappuccino">
+      <div class="card-body">
+        <h5 class="card-title">Cappuccino</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/expresso 2.png" class="card-img-top" alt="Espresso">
+      <div class="card-body">
+        <h5 class="card-title">Espresso</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<h1 class="text-center my-5"> Kakut </h1>
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/suklaakakku 2.png" class="card-img-top" alt="Suklaakakku">
+      <div class="card-body">
+        <h5 class="card-title">Suklaakakku</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/porkkanakakku 2.png" class="card-img-top" alt="Porkkanakakku">
+      <div class="card-body">
+        <h5 class="card-title">Porkkanakakku</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/vadelmakakku 2.png" class="card-img-top" alt="Vadelmakakku">
+      <div class="card-body">
+        <h5 class="card-title">Vadelmakakku</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/juustokakku 2.png" class="card-img-top" alt="Juustokakku">
+      <div class="card-body">
+        <h5 class="card-title">Juustokakku</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<h1 class="text-center my-5"> Sämpylät </h1>
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/kanasämpylä 2.png" class="card-img-top" alt="Kanasämpylä">
+      <div class="card-body">
+        <h5 class="card-title">Kanasämpylä</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/kinkkusämpylä 2.png" class="card-img-top" alt="Kinkkusämpylä">
+      <div class="card-body">
+        <h5 class="card-title">Kinkkusämpylä</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/lohisämpylä 2.png" class="card-img-top" alt="Lohisämpylä">
+      <div class="card-body">
+        <h5 class="card-title">Lohisämpylä</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./kuvat/motsarellasämpylä 2.png" class="card-img-top" alt="Motsarellasämpylä">
+      <div class="card-body">
+        <h5 class="card-title">Motsarellasämpylä</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container"> 
+    <div class="row" >
+    </div> 
+    </div>   
+    <div class="row" >
+      <div class="col" style="background-color: black;">
+      </div>
+    </div>
+     <div class="container"> 
+    <div class="row" >
+  <div class="col-md-4"> 
+  <h2>Aukioloajat</h2>
+    <ul class="pseudo-list">
+        <li>Ma 10:00-19:00</li>
+        <li>Ti 10:00-19:00</li>
+        <li>Ke 10:00-19:00</li> 
+        <li>To 10:00-19:00</li>
+        <li>Pe 10:00-19:00</li>            
+        <li>La 11:00-16:00</li>
+        <li>Su 11:00-15:00</li>
+      </ul>
+      </div>
+
+      <div class="col-md-4">
+      <h3>Poikkeusaukiolot:</h3>
+        <ul class="pseudo-list">
+            <li>Jouluaattona 10:00-14:00</li>
+            <li>Uudenvuodenaattona 10:00-14:00</li>
+            <li>Suljettu: 24.12.2026 - 25.12.2026</li>
+        </ul>
+        </div>
+
+         <div class="col-md-4">
+          <h3>Yhteystiedot:</h3>
+          <ul class="pseudo-list">
+            <li>l.cafe@librarycafe.fi</li>
+            <li>+358 12 345 6789</li>
+          </ul>
+        </div>
+         </div>
+    </div>
+    
+
+</footer>
   </body>
 </html>
