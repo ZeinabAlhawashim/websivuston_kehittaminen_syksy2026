@@ -5,17 +5,16 @@ body {
     min-height: 120px;
 }
 .navbar {
-    background-color:black
-    !important;
+    background-color: #211B18; 
 }
+
 
 .navbar .nav-link {
     color: white !important;
 }
 
-.navbar {
-    min-height: 120px;
-    background-color: #503333;
+.navbar .container-fluid {
+    background-color: #211B18 !important;
 }
 
 .navbar-brand img {
@@ -44,20 +43,13 @@ body {
 }
 
 footer {
-  background-color: black;
-  color: white;
-  
+  background-color: #211B18;
+  color: #F5EFE6;
+  padding: 45px 0 20px;
 }
 body {
   color: black
 }
-main {
-  background-color: #DED0BF
-}
-main {
-  text-align: center;
-}
-
 header {
   color: #DED0BF
 }
@@ -127,4 +119,65 @@ footer h3::after {
     height: 70vh;
     object-fit: cover;
     display: block;
+}
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+main {
+    background-color: white;
+}
+.transition-button {
+        background-color: black;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+      
+      .transition-button:hover {
+        background-color: #4e342e;
+      }
+button.transition-button {
+         color: white;
+         }
+.animation-container {
+    width: 160px;
+    margin: 15px auto;
+}
+
+.tietoa-osio {
+    background-color: #f6eee5;
+    color: #51382a;
+    padding: 35px 15px;
+}
+
+.animation-container {
+    width: 160px;
+    margin: 15px auto;
+}
+
+.animation-box {
+    width: 60px;
+    height: 3px;
+    background-color: #a77b54;
+    border-radius: 5px;
+    position: relative;
+    animation: move 2s infinite alternate ease-in-out;
+}
+
+@keyframes move {
+    from {
+        left: 0;
+    }
+    to {
+        left: 100px;
+    }
+}
+details {
+    background-color: #f6eee5;
+    color: #51382a;
+}
+
+summary {
+    cursor: pointer;
 }

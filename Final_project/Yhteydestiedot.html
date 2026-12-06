@@ -8,22 +8,16 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
      <link rel="stylesheet" href="style.css" />
      <!-- linkitetty css tiedosto -->
-       <style>
-        footer {
-          background-color: black;
-          padding: 60px 0;
-          text-align: center;
-        }
-      </style>
+    
 </head>
   <body> 
-      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <nav class="navbar navbar-expand-lg navbar-dark">
         <!--logo keskelle-->
         <a class="navbar-brand position-absolute start-50 translate-middle-x" href="#">
           <img src="./kuvat/logo.png" alt="Logo">
         </a>
 
-  <div class="container-fluid">
+  <div class="container-fluid ">
     <a class="nav-link text-white" href="./index.html">Etusivu</a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -46,17 +40,28 @@
 </ul>
     </div>
   </div>
-</nav>
+</nav> 
 <img src="./kuvat/kahvila.png" class="main-kuva mt-5" alt="Kahvila">
- <h1 class="text-center my-5" fw-bold style="color: #503333;">Ota yhteyttä</h1>
-<div class="text-center">
-    <p>Onko sinulla kysyttävää tai palautetta? Voit ottaa meihin yhteyttä puhelimitse tai sähköpostitse.</p>
-    <p>Sähköpostiosoite:l.cafe@librarycafe.fi</p>
-    <p>Puhelinnumero: +358 12 345 6789</p>
-    <p>Puhelinpalvelu: ma-pe klo 9.00-14.00</p>
-</div>
+<!--mt-5 tekee tyhjän tilaa yläpuolelle-->
 
- <div class="mb-3">
+<h1 class="text-center my-5" fw-bold style="color: #503333;">Aukioloajat</h1>
+<div class="text-center" style="color: #503333; background-color: #f6eee5;">
+    <p class="fw-bold" style="color: #503333;">Ma-pe 10.00-19.00</p>
+    <p class="fw-bold" style="color: #503333;">La 11.00-16.00</p>
+    <p class="fw-bold" style="color: #503333;">Su 11.00-15.00</p>
+    <p class="fw-bold" style="color: #503333;">Jouluaattona 10.00-14.00</p>
+    <p class="fw-bold" style="color: #503333;">Uudenvuodenaattona 10.00-14.00</p>
+    <p class="fw-bold" style="color: #503333;">Suljettu 25.12.2026</p>
+</div>
+ <h1 class="text-center my-5" fw-bold style="color: #503333;">Ota yhteyttä</h1>
+<div class="text-center" style="color: #503333; background-color: #f6eee6;">
+    <p class="fw-bold" style="color: #503333;">Onko sinulla kysyttävää tai palautetta? Voit ottaa meihin yhteyttä puhelimitse, sähköpostitse tai alla olevalla lomakkeella.</p>
+    <p class="fw-bold" style="color: #503333;">Sähköpostiosoite: cafe.l@cafelibrary.fi</p>
+    <p class="fw-bold" style="color: #503333;">Puhelinnumero: +358 12 345 6789</p>
+    <p class="fw-bold" style="color: #503333;">Puhelinpalvelu: ma-pe klo 9.00-14.00 </p>
+</div>
+   
+ <div class="mb-3 my-5">
   <label for="exampleFormControlInput1" class="form-label">Sähköpostiosoite</label>
   <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
 </div>
@@ -64,7 +69,7 @@
   <label for="exampleFormControlTextarea1" class="form-label">Viesti</label>
   <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
   <div class="text-below">
-    <button type="button" class="btn btn-dark">Lähetä</button>
+    <button class="transition-button">Lähetä</button>
   </div>
 </div>
  <footer>
@@ -92,7 +97,7 @@
      <div class="col-md-4">
       <h3>Yhteystiedot</h3>
           <ul>
-            <li>l.cafe@librarycafe.fi</li>
+            <li>cafe.l@cafelibrary.fi</li>
             <li>+358 12 345 6789</li>
          </ul>
       </div>
