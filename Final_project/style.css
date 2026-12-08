@@ -181,3 +181,39 @@ details {
 summary {
     cursor: pointer;
 }
+.navbar .nav-link {
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #51382a;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.navbar .nav-link:hover {
+    color: #51382a;
+}
+.footer-link {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.footer-link:hover {
+    color: #d4b896;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    }
+
+.etusivu-linkki {
+    background-color: #d4b896;
+    color: #503333;
+    font-weight: bold;
+}
+
+.etusivu-linkki:hover {
+    background-color: #d4b896;
+    color: #503333;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}

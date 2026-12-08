@@ -13,7 +13,7 @@
   <body>
     <nav class="navbar navbar-expand-lg navbar-dark">
         <!--logo keskelle-->
-        <a class="navbar-brand position-absolute start-50 translate-middle-x" href="#">
+        <a class="navbar-brand position-absolute start-50 translate-middle-x" href="./index.html" title="Etusivu">
           <img src="./kuvat/logo.png" alt="Logo">
         </a>
  <div class="container-fluid">
@@ -45,9 +45,13 @@
   </div>
 
 </nav>
-<h1 class="text-center my-5" style="color: #503333;"> Menu </h1>
-<h2 class="text-center my-5" style="color: #503333;"> Juomat </h2>
-
+<h1 class="text-center mt-5 py-4" style="background-color: #f4ede3; color: #503333;"> Menu </h1>
+<div class="text-center my-4">
+    <h2 class=" px-4 py-3"
+        style="background-color: #f4ede3; color: #503333;">
+        Juomat
+    </h2>
+</div>
 <div class="row row-cols-1 row-cols-md-2 g-4">
   <div class="col">
     <div class="card">
@@ -243,8 +247,12 @@
     </div>
   </div>
 </div>
-<h2 class="text-center my-5" style="color: #503333;"> Kakut </h2>
-<div class="row row-cols-1 row-cols-md-2 g-4">
+<div class="text-center my-4">
+    <h2 class=" px-4 py-3"
+        style="background-color: #f4ede3; color: #503333;">
+        Kakut
+    </h2>
+</div><div class="row row-cols-1 row-cols-md-2 g-4">
   <div class="col">
     <div class="card">
       <img src="./kuvat/suklaakakku2.png" class="card-img-top" alt="Suklaakakku">
@@ -286,7 +294,13 @@
     </div>
   </div>
 </div>
-<h2 class="text-center my-5" style="color: #503333;"> Sämpylät </h2>
+<div class="text-center my-4">
+<h2 class=" px-4 py-3"
+        style="background-color: #f4ede3; color: #503333;">
+        Sämpylät
+    </h2>
+</div>
+
 <div class="row row-cols-1 row-cols-md-2 g-4">
   <div class="col">
     <div class="card">
@@ -332,6 +346,18 @@
   <!-- mb-5 tekee tyhjää tilaa alapuolelle -->
 </div>
 
+<div class="d-flex justify-content-center flex-wrap gap-3 my-4">
+
+    <a href="./index.html" class="btn etusivu-linkki">Etusivu</a>
+
+    <a href="./tietoameistä.html" class="btn etusivu-linkki">Tietoa meistä</a>
+
+    <a href="./Yhteydestiedot.html" class="btn etusivu-linkki">Yhteystiedot</a>
+
+   <a href="./menu.html" class="btn etusivu-linkki">Siirry sivun alkuun</a>
+
+
+</div>
 
 
 <footer> 
@@ -361,7 +387,10 @@
           <ul>
             <li>cafe.l@cafelibrary.fi</li>
             <li>+358 12 345 6789</li>
-         </ul>
+            <a href="./Yhteydestiedot.html" class="footer-link"> 
+              Yhteystiedot 
+            </a>         
+          </ul>
       </div>
 
     </div>
